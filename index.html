@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAHMOUD ELABSAWI | AI, Desktop GUI & Front-End CV</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="intro-active">
+
+    <!-- 1. دخلة البداية -->
+    <section class="cv-splash" id="splashScreen">
+        <div class="splash-inner">
+            <span class="splash-kicker" id="splashKicker">CURRICULUM VITAE</span>
+            <h1 class="splash-name" id="splashName">
+                <span class="name-first">MAHMOUD</span>
+                <span class="name-last">ELABSAWI</span>
+            </h1>
+            <div class="splash-avatar-wrap" id="splashAvatarWrap">
+                <img src="profile.jpg" alt="Mahmoud Ahmed Elabsawi">
+            </div>
+            <p class="splash-tagline" id="splashTagline">CS &amp; AI • DESKTOP GUI &amp; FRONT-END</p>
+            <button class="splash-enter-btn" id="splashEnterBtn">
+                Enter CV <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+        <button class="splash-skip" id="skipSplashBtn">Skip Intro →</button>
+    </section>
+
+    <!-- 2. واجهة البورتفوليو التفاعلية -->
+    <div class="cv-app" id="cvApp">
+        <header class="top-bar">
+            <div class="top-left">
+                <button class="brand-logo" data-nav="home">MAHMOUD <span>ELABSAWI</span></button>
+                <nav class="top-links">
+                    <button class="nav-btn active" data-nav="home">Home</button>
+                    <button class="nav-btn" data-nav="story">Full Story</button>
+                    <button class="nav-btn" data-nav="skills">Skills</button>
+                    <button class="nav-btn" data-nav="projects">Originals</button>
+                    <button class="nav-btn" data-nav="contact">Contact</button>
+                </nav>
+            </div>
+            <div class="top-right">
+                <span class="loc-pill"><i class="fa-solid fa-location-dot"></i> Mansoura, Egypt</span>
+                <button class="replay-mini-btn" id="replayIntroBtn">
+                    <i class="fa-solid fa-rotate-left"></i> Intro
+                </button>
+            </div>
+        </header>
+
+        <main class="views-container">
+
+            <!-- VIEW 1: HOME -->
+            <section class="view active" id="view-home">
+                <div class="hero-banner">
+                    <div class="hero-left">
+                        <div class="series-tag"><span>MAHMOUD</span> ELABSAWI</div>
+                        <h1 class="hero-main-title">
+                            MAHMOUD<br>
+                            <span>ELABSAWI</span>
+                        </h1>
+                        <div class="hero-meta">
+                            <span class="match-tag">CS &amp; AI</span>
+                            <span>Mansoura University</span>
+                            <span class="hd-badge">DESKTOP GUI &amp; FRONT-END</span>
+                        </div>
+                        <p class="hero-role-line">CS &amp; AI STUDENT • DESKTOP GUI &amp; FRONT-END DEVELOPER</p>
+                        <p class="hero-summary">
+                            Computer Science &amp; Artificial Intelligence student building smart desktop GUI applications and modern front-end web interfaces, with experience in Python, C#, OOP, advertising, and client communication.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn-primary" data-nav="story"><i class="fa-solid fa-file-lines"></i> Full Story</button>
+                            <button class="btn-secondary" data-nav="contact"><i class="fa-solid fa-arrow-up-right-from-square"></i> Contact &amp; Links</button>
+                        </div>
+                    </div>
+
+                    <div class="hero-right">
+                        <div class="hero-portrait-frame">
+                            <img src="profile.jpg" alt="Mahmoud Ahmed Elabsawi">
+                            <div class="hero-portrait-fade"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="continue-section">
+                    <div class="continue-header">
+                        <h3>Explore Sections</h3>
+                        <span>Direct navigation</span>
+                    </div>
+                    <div class="explore-grid">
+                        <button class="explore-card grad-coral" data-nav="story">
+                            <span class="ep-tag">01 / PROFILE</span>
+                            <h4>FULL STORY</h4>
+                            <p>Education, background &amp; core profile</p>
+                        </button>
+                        <button class="explore-card grad-dark" data-nav="skills">
+                            <span class="ep-tag">02 / CAPABILITIES</span>
+                            <h4>SKILLS</h4>
+                            <p>AI foundations, C#, Desktop GUI &amp; Web</p>
+                        </button>
+                        <button class="explore-card grad-warm" data-nav="projects">
+                            <span class="ep-tag">03 / WORK</span>
+                            <h4>ORIGINALS</h4>
+                            <p>Desktop GUI &amp; Front-End builds</p>
+                        </button>
+                        <button class="explore-card grad-slate" data-nav="contact">
+                            <span class="ep-tag">04 / CONNECT</span>
+                            <h4>CONTACT</h4>
+                            <p>Email, phone, LinkedIn &amp; GitHub</p>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 2: FULL STORY -->
+            <section class="view" id="view-story">
+                <div class="story-layout">
+                    <div class="story-main">
+                        <span class="kicker">CURRICULUM VITAE</span>
+                        <h2 class="section-heading">FULL <span>STORY</span></h2>
+                        <h3 class="story-full-name">MAHMOUD AHMED EL-SAYED ELABSAWI</h3>
+
+                        <div class="story-block">
+                            <h4>EDUCATION</h4>
+                            <div class="story-item">
+                                <div class="story-item-top">
+                                    <strong>Faculty of Computers &amp; Information — Mansoura University</strong>
+                                    <span>CS &amp; AI</span>
+                                </div>
+                                <p>Studying Computer Science &amp; Artificial Intelligence, focusing on smart desktop GUI applications (C# &amp; OOP), front-end web development, and programming foundations (plus light coursework exposure to digital logic and Arduino).</p>
+                            </div>
+                        </div>
+
+                        <div class="story-block">
+                            <h4>EXPERIENCE &amp; BACKGROUND</h4>
+                            <div class="story-item">
+                                <div class="story-item-top">
+                                    <strong>Advertising &amp; Promotional Outreach</strong>
+                                    <span>Client &amp; Visual Work</span>
+                                </div>
+                                <p>Worked in advertising, handling client communication, presentation concepts, and practical outreach.</p>
+                            </div>
+                            <div class="story-item">
+                                <div class="story-item-top">
+                                    <strong>Client Communication &amp; Operations</strong>
+                                    <span>Communication</span>
+                                </div>
+                                <p>Experienced in clear client interaction, structured follow-up, and practical problem solving.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="story-side">
+                        <div class="side-card">
+                            <h4>PROFILE DETAILS</h4>
+                            <p><strong>Location:</strong> Mansoura, Egypt</p>
+                            <p><strong>Focus:</strong> AI, Desktop GUI &amp; Front-End</p>
+                            <p><strong>Availability:</strong> Projects &amp; internships</p>
+                        </div>
+                        <div class="side-card">
+                            <h4>CORE STACK</h4>
+                            <div class="pill-wrap">
+                                <span>Python</span><span>C#</span><span>OOP</span><span>Desktop GUI</span>
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MS Office</span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- VIEW 3: SKILLS -->
+            <section class="view" id="view-skills">
+                <span class="kicker">CAPABILITIES</span>
+                <h2 class="section-heading">SKILL <span>UNIVERSE</span></h2>
+                <div class="universe-layout">
+                    <div class="universe-tabs">
+                        <button class="u-tab active" data-u="all">ALL SKILLS <span>12</span></button>
+                        <button class="u-tab" data-u="ai">AI &amp; PYTHON <span>4</span></button>
+                        <button class="u-tab" data-u="desktop">DESKTOP &amp; OOP <span>3</span></button>
+                        <button class="u-tab" data-u="frontend">FRONT-END WEB <span>3</span></button>
+                        <button class="u-tab" data-u="other">OFFICE &amp; BASICS <span>2</span></button>
+                    </div>
+
+                    <div class="universe-cards" id="universeCards">
+                        <div class="u-card" data-cat="ai frontend"><span>01 / CORE</span><h4>Python</h4><p>Scripting, problem solving &amp; AI foundations</p></div>
+                        <div class="u-card" data-cat="ai"><span>02 / DATA</span><h4>Data &amp; Math Logic</h4><p>Arrays, data preparation &amp; analytical reasoning</p></div>
+                        <div class="u-card" data-cat="ai"><span>03 / ML</span><h4>ML Fundamentals</h4><p>Model workflows, training &amp; evaluation basics</p></div>
+                        <div class="u-card" data-cat="ai frontend"><span>04 / AI</span><h4>AI Integration</h4><p>Connecting smart models &amp; interactive tools</p></div>
+                        <div class="u-card" data-cat="desktop"><span>05 / OOP</span><h4>C# &amp; OOP</h4><p>Classes, inheritance &amp; clean architecture</p></div>
+                        <div class="u-card" data-cat="desktop"><span>06 / GUI</span><h4>Desktop GUI</h4><p>Smart Windows Forms desktop applications</p></div>
+                        <div class="u-card" data-cat="desktop ai"><span>07 / LOGIC</span><h4>Algorithms &amp; Logic</h4><p>Structured logic &amp; step-by-step problem solving</p></div>
+                        <div class="u-card" data-cat="frontend"><span>08 / WEB</span><h4>HTML5</h4><p>Semantic structure &amp; accessible markup</p></div>
+                        <div class="u-card" data-cat="frontend"><span>09 / UI</span><h4>CSS3 &amp; Motion</h4><p>Responsive layouts, themes &amp; smooth transitions</p></div>
+                        <div class="u-card" data-cat="frontend"><span>10 / JS</span><h4>JavaScript</h4><p>Interactive interfaces, state &amp; DOM control</p></div>
+                        <div class="u-card" data-cat="other"><span>11 / TOOLS</span><h4>MS Office</h4><p>Word, Excel &amp; structured documents</p></div>
+                        <div class="u-card" data-cat="other"><span>12 / COURSEWORK</span><h4>Digital Logic &amp; Arduino</h4><p>Basic academic familiarity with logic gates &amp; boards</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 4: ORIGINALS / PROJECTS -->
+            <section class="view" id="view-projects">
+                <span class="kicker">PORTFOLIO</span>
+                <h2 class="section-heading">FEATURED <span>ORIGINALS</span></h2>
+                <div class="originals-grid">
+                    <article class="orig-card orig-coral"
+                        data-title="Matrix Solver — Gaussian & Gauss-Jordan"
+                        data-label="DESKTOP GUI • C# WINDOWS FORMS"
+                        data-desc="Windows Forms desktop application built in C# using Visual Studio to solve linear systems step-by-step via Gaussian Elimination and Gauss-Jordan Elimination, featuring dynamic matrix brackets and custom visual styling."
+                        data-stack="C#, Windows Forms, OOP, Visual Studio"
+                        data-github="https://github.com/mahmoudalebsawi-eng">
+                        <span class="orig-label">DESKTOP GUI</span>
+                        <h3>MATRIX SOLVER</h3>
+                        <p>Step-by-step Gaussian &amp; Gauss-Jordan elimination in C# Windows Forms.</p>
+                        <div class="orig-tags"><span>C#</span><span>Desktop GUI</span><span>OOP</span></div>
+                        <span class="orig-hint">Click to view details →</span>
+                    </article>
+
+                    <article class="orig-card orig-dark"
+                        data-title="Student Records System (WindowsFormsApp2)"
+                        data-label="DESKTOP GUI • OOP & FILE I/O"
+                        data-desc="C# Windows Forms application using inheritance between Person and Student classes, search filtering, and persistent storage in students.txt."
+                        data-stack="C#, OOP, Windows Forms, File I/O"
+                        data-github="https://github.com/mahmoudalebsawi-eng">
+                        <span class="orig-label">FRONT-END &amp; DESKTOP</span>
+                        <h3>STUDENT RECORDS APP</h3>
+                        <p>Person &amp; Student inheritance, search filter, and text-file persistence.</p>
+                        <div class="orig-tags"><span>C#</span><span>OOP</span><span>students.txt</span></div>
+                        <span class="orig-hint">Click to view details →</span>
+                    </article>
+
+                    <article class="orig-card orig-warm"
+                        data-title="Interactive Web & Voice AI Tools"
+                        data-label="FRONT-END • WEB & API"
+                        data-desc="Interactive web projects including an Egyptian Arabic Text-to-Speech interface powered by ElevenLabs API and a mock secondary-school exam results portal."
+                        data-stack="HTML, CSS, JavaScript, ElevenLabs API"
+                        data-github="https://github.com/mahmoudalebsawi-eng">
+                        <span class="orig-label">TOOLS &amp; AUTOMATION</span>
+                        <h3>WEB &amp; AI INTERFACES</h3>
+                        <p>Interactive web builds combining custom UI states with practical tools.</p>
+                        <div class="orig-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <span class="orig-hint">Click to view details →</span>
+                    </article>
+                </div>
+
+                <div class="project-drawer" id="projectDrawer" hidden>
+                    <div class="drawer-top">
+                        <div>
+                            <span class="orig-label" id="drawerLabel"></span>
+                            <h3 id="drawerTitle"></h3>
+                        </div>
+                        <button type="button" class="drawer-close" id="closeDrawerBtn">✕</button>
+                    </div>
+                    <p id="drawerDesc"></p>
+                    <div class="drawer-stack" id="drawerStack"></div>
+                    <div class="drawer-actions">
+                        <a href="https://github.com/mahmoudalebsawi-eng" target="_blank" rel="noopener" class="btn-primary" id="drawerGithubLink">
+                            <i class="fa-brands fa-github"></i> Open on GitHub
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 5: CONTACT -->
+            <section class="view" id="view-contact">
+                <div class="finale-box">
+                    <span class="kicker">GET IN TOUCH</span>
+                    <h2 class="finale-title">LET'S <span>CONNECT</span></h2>
+                    <p class="finale-sub">MAHMOUD AHMED EL-SAYED ELABSAWI • MANSOURA, EGYPT</p>
+
+                    <div class="finale-actions">
+                        <a href="mailto:mahmoudalebsawi@gmail.com" class="btn-primary"><i class="fa-solid fa-envelope"></i> mahmoudalebsawi@gmail.com</a>
+                        <a href="tel:+201025146315" class="btn-secondary"><i class="fa-solid fa-phone"></i> 01025146315</a>
+                        <a href="https://www.linkedin.com/in/mahmoud-elabsawi-7a47033a8" target="_blank" class="btn-secondary"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                        <a href="https://github.com/mahmoudalebsawi-eng" target="_blank" class="btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
